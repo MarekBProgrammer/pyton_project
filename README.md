@@ -22,3 +22,7 @@ the goal of this project is to create a working graphical desktop application wh
 2. make sure kwiat.png is placed in the same directory as the main python script.
 3. run the game:
     python main.py
+
+##expected results:
+
+a stable, functional desktop application written in python featuring proper event handling, frame-rate-independent animations (delta time), and a scalable upgrade shop ui.
